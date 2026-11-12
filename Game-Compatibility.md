@@ -1,5 +1,3 @@
-# Game compatibility
-
 Native GPU backend on the BC-250 (40 CU unlocked). FPS figures are approximate, measured in normal play.
 If you test a game, open a `[GAME]` issue with the title ID, game version, Kyty build and a log, and the table gets updated.
 
