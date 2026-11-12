@@ -1,1 +1,1 @@
-Welcome to the KytyPS5-Native wiki!
+- [Game compatibility](Game-Compatibility)
